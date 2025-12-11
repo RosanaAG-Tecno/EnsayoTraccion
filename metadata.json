@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Ensayo de Tracción",
+  "description": "Herramienta interactiva para visualizar y analizar el comportamiento de metales bajo esfuerzos de tracción, generando curvas de Tensión-Deformación en tiempo real.",
+  "requestFramePermissions": []
+}
